@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Focus To-Do List",
+  "version": "1.0",
+  "description": "A beautiful, premium to-do list extension.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Focus To-Do"
+  },
+  "permissions": ["storage"]
+}
